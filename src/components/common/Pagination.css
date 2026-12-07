@@ -1,0 +1,7 @@
+.pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); padding-top: var(--space-4); font-size: var(--text-sm); color: var(--color-text-secondary); }
+.pagination__controls { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.pagination__size { display: flex; align-items: center; gap: var(--space-2); }
+.pagination__size .form-control { width: auto; padding: 0.35rem 0.6rem; }
+.pagination__btn { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-card); color: var(--color-text); }
+.pagination__btn:hover:not(:disabled) { background: var(--color-bg); }
+.pagination__btn:disabled { opacity: 0.45; cursor: not-allowed; }

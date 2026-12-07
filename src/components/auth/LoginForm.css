@@ -1,0 +1,14 @@
+.login-form { display: grid; gap: var(--space-4); }
+.login-form__submit { width: 100%; margin-top: var(--space-1); }
+
+.login-form__alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+}
+.login-form__alert svg { flex-shrink: 0; margin-top: 2px; }
+.login-form__alert--error { background: var(--color-danger-soft); color: #991b1b; border: 1px solid #fecaca; }
+.login-form__alert--info { background: var(--color-info-soft); color: #1e3a8a; border: 1px solid #bfdbfe; }

@@ -1,0 +1,23 @@
+.cprev { display: grid; gap: var(--space-4); }
+.cprev__box { padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font-size: var(--text-sm); }
+.cprev__box ul { margin: var(--space-2) 0 0; padding-left: var(--space-5); display: grid; gap: var(--space-1); }
+.cprev__box strong { display: inline-flex; align-items: center; gap: var(--space-2); }
+.cprev__box--danger { background: var(--color-danger-soft); color: #991b1b; }
+.cprev__box--warn { background: var(--color-warning-soft); color: #78350f; }
+.cprev__numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--space-3); }
+.cprev__num { padding: var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-card); font-size: var(--text-sm); color: var(--color-text-secondary); }
+.cprev__num span { display: block; font-size: var(--text-2xl); font-weight: var(--weight-bold); color: var(--color-dark); }
+.cprev__num--ok { background: var(--color-primary-softer); border-color: #bbf7d0; }
+.cprev__num--ok span { color: var(--color-primary-hover); }
+.cprev__cols { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+@media (min-width: 1000px) { .cprev__cols { grid-template-columns: 1fr 1fr; align-items: start; } }
+.cprev__bubble { max-width: 340px; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: #dcf8c6; white-space: pre-wrap; overflow-wrap: anywhere; font-size: var(--text-sm); }
+.cprev__img { display: block; max-width: 100%; border-radius: var(--radius-sm); margin-bottom: var(--space-2); }
+.cprev__meta { margin-top: var(--space-3); }
+.cprev__reasons { list-style: none; margin: 0 0 var(--space-3); padding: 0; display: grid; gap: var(--space-2); font-size: var(--text-sm); }
+.cprev__reasons li { display: flex; justify-content: space-between; gap: var(--space-3); padding-bottom: var(--space-2); border-bottom: 1px solid var(--color-border); }
+.cprev__samples { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: var(--space-2); font-size: var(--text-sm); }
+.cprev__cap { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-3); margin-top: var(--space-4); }
+.cprev__cap .form-control { width: 220px; }
+.cprev__cap .form-field__label { flex-basis: 100%; }
+.cprev__schedule, .cprev__agree { width: fit-content; }

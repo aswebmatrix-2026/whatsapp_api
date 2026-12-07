@@ -1,0 +1,16 @@
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-6);
+}
+
+.page-header__title { font-size: var(--text-2xl); font-weight: var(--weight-bold); }
+.page-header__description { margin-top: var(--space-1); color: var(--color-text-secondary); max-width: 60ch; }
+.page-header__actions { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+
+@media (min-width: 768px) {
+  .page-header__title { font-size: var(--text-3xl); }
+}

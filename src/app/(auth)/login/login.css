@@ -1,0 +1,36 @@
+.login { min-height: 100vh; display: grid; grid-template-columns: 1fr; background: var(--color-bg); }
+
+.login__brand-panel { display: none; }
+
+.login__card { width: min(100%, 440px); margin: 0 auto; padding: var(--space-10) var(--space-5); align-self: center; }
+
+.login__mobile-brand { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-8); }
+
+.login__logo { display: grid; place-items: center; width: 42px; height: 42px; border-radius: var(--radius-md); background: var(--color-primary); color: #fff; flex-shrink: 0; }
+.login__app-name { font-weight: var(--weight-bold); color: #fff; }
+.login__app-name--dark { color: var(--color-dark); }
+
+.login__title { font-size: var(--text-2xl); }
+.login__subtitle { margin: var(--space-1) 0 var(--space-6); color: var(--color-text-secondary); }
+
+@media (min-width: 960px) {
+  .login { grid-template-columns: minmax(380px, 5fr) 6fr; }
+
+  .login__brand-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-6);
+    padding: var(--space-12);
+    background: linear-gradient(160deg, var(--color-dark) 0%, #0f2a1d 100%);
+    color: #cbd5e1;
+  }
+  .login__brand { display: flex; align-items: center; gap: var(--space-3); }
+  .login__headline { max-width: 14ch; font-size: 2.4rem; line-height: 1.15; color: #fff; }
+  .login__highlights { display: grid; gap: var(--space-4); }
+  .login__highlights li { display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm); }
+  .login__highlights svg { color: #4ade80; flex-shrink: 0; }
+
+  .login__mobile-brand { display: none; }
+  .login__card { padding: var(--space-12) var(--space-8); }
+}

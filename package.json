@@ -1,0 +1,47 @@
+{
+  "name": "as-whatsapp-manager",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AS WhatsApp Manager - WhatsApp bulk messaging management system",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "admin:create": "node --env-file=.env.local scripts/create-admin.mjs",
+    "admin:reset-password": "node --env-file=.env.local scripts/create-admin.mjs --reset-password",
+    "db:indexes": "node --env-file=.env.local scripts/sync-indexes.mjs",
+    "seed:demo": "node --env-file=.env.local scripts/seed-demo.mjs",
+    "seed:demo:remove": "node --env-file=.env.local scripts/seed-demo.mjs --remove",
+    "test:db": "node --env-file=.env.local --test scripts/tests/db.test.mjs",
+    "test:auth": "node --env-file=.env.local --test scripts/tests/auth.test.mjs",
+    "test:dashboard": "node --env-file=.env.local --test scripts/tests/dashboard.test.mjs",
+    "test:all": "node scripts/tests/run-all.mjs",
+    "test:contacts": "node --env-file=.env.local --test scripts/tests/contacts.test.mjs",
+    "test:media": "node --env-file=.env.local --test scripts/tests/media.test.mjs",
+    "test:whatsapp": "node --env-file=.env.local --test scripts/tests/whatsapp.test.mjs",
+    "test:webhooks": "node --env-file=.env.local --test scripts/tests/webhooks.test.mjs",
+    "test:templates": "node --env-file=.env.local --test scripts/tests/templates.test.mjs",
+    "worker": "node --env-file=.env.local workers/campaignWorker.js",
+    "test:campaigns": "node --env-file=.env.local --test scripts/tests/campaigns.test.mjs",
+    "scheduler": "node --env-file=.env.local workers/schedulerWorker.js",
+    "test:scheduling": "node --test scripts/tests/scheduling.test.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "exceljs": "^4.4.0",
+    "jose": "^6.2.18",
+    "lucide-react": "^1.77.0",
+    "mongoose": "^9.12.3",
+    "next": "^16.4.6",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "recharts": "^3.11.0"
+  },
+  "type": "module",
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}

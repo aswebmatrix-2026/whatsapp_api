@@ -1,0 +1,3 @@
+.chart-box { width: 100%; height: 280px; }
+.chart-box--tall { height: 320px; }
+@media (min-width: 768px) { .chart-box { height: 300px; } .chart-box--tall { height: 340px; } }

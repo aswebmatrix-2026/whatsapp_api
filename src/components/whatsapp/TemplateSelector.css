@@ -1,0 +1,5 @@
+.ts { display: grid; gap: var(--space-5); grid-template-columns: 1fr; }
+@media (min-width: 900px) { .ts { grid-template-columns: 1fr 360px; align-items: start; } }
+.ts__map { display: grid; grid-template-columns: 70px minmax(150px, 230px) 1fr; gap: var(--space-2); align-items: center; }
+.ts__map code { padding: 2px 6px; background: #f1f5f9; border-radius: 4px; font-size: var(--text-xs); }
+.ts__list { margin: var(--space-1) 0 0; padding-left: 1.1rem; display: grid; gap: 2px; list-style: disc; } .ts__line { display: flex; gap: var(--space-2); align-items: center; }

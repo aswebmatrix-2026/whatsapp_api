@@ -1,0 +1,8 @@
+.tb { display: grid; grid-template-columns: 1fr; gap: var(--space-4); align-items: start; }
+@media (min-width: 1100px) { .tb { grid-template-columns: minmax(0, 1fr) 400px; } .tb__side { position: sticky; top: calc(var(--topbar-height) + var(--space-4)); } }
+.tb__form { display: grid; gap: var(--space-4); min-width: 0; }
+.tb__grid { display: grid; gap: var(--space-4); grid-template-columns: 1fr; } @media (min-width: 700px) { .tb__grid { grid-template-columns: 1fr 1fr; } }
+.tb__example { display: grid; grid-template-columns: 56px 1fr; gap: var(--space-2); align-items: center; }
+.tb__example code { padding: 2px 6px; background: #f1f5f9; border-radius: 4px; font-size: var(--text-xs); }
+.tb__warnings { margin: var(--space-3) 0 0; padding: var(--space-3) var(--space-4) var(--space-3) 1.6rem; border-radius: var(--radius-md); background: var(--color-warning-soft); color: #78350f; font-size: var(--text-sm); display: grid; gap: 4px; }
+.tb__actions { position: sticky; bottom: 0; padding: var(--space-3) 0; background: linear-gradient(transparent, var(--color-bg) 30%); }

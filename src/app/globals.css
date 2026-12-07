@@ -1,0 +1,3 @@
+/* Global entry point. Component styles live next to their components. */
+@import "../styles/variables.css";
+@import "../styles/base.css";

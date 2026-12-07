@@ -1,0 +1,17 @@
+.wa { display: grid; gap: var(--space-4); max-width: 880px; }
+.wa__form { display: grid; gap: var(--space-4); max-width: 560px; }
+.wa__saved { display: inline-flex; align-items: center; gap: 4px; color: #166534; } .wa__unset { color: var(--color-text-secondary); }
+.wa__steps { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.wa__steps li { display: flex; gap: var(--space-2); align-items: flex-start; font-size: var(--text-sm); padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); }
+.wa__steps li svg { flex-shrink: 0; margin-top: 2px; }
+.wa__steps .is-ok { background: var(--color-primary-softer); color: #166534; } .wa__steps .is-warn { background: var(--color-warning-soft); color: #78350f; } .wa__steps .is-bad { background: var(--color-danger-soft); color: #991b1b; }
+.wa__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin: 4px 0 0; font-size: var(--text-sm); }
+.wa__how { margin: 0; padding-left: 1.2rem; display: grid; gap: var(--space-2); font-size: var(--text-sm); color: var(--color-text-secondary); }
+.wa__contacts { display: grid; gap: 4px; margin: var(--space-2) 0 0; padding: 0; list-style: none; font-size: var(--text-sm); }
+.wa__map { display: grid; grid-template-columns: 90px minmax(140px, 220px) 1fr; gap: var(--space-2); align-items: center; }
+.wa__map code { padding: 2px 6px; background: #f1f5f9; border-radius: 4px; font-size: var(--text-xs); }
+.wa__tpl { padding: var(--space-3); background: #f0fdf4; border-radius: var(--radius-md); font-size: var(--text-sm); white-space: pre-wrap; }
+.murl { display: flex; gap: var(--space-2); align-items: center; margin-top: 4px; } .murl code { flex: 1; min-width: 0; padding: 6px 8px; background: #f1f5f9; border-radius: 6px; font-size: var(--text-xs); overflow-wrap: anywhere; }
+.mkinds { display: inline-flex; flex-wrap: wrap; padding: 3px; gap: 2px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-card); width: fit-content; }
+.mkinds__btn { padding: 0.4rem 0.8rem; border: 0; border-radius: var(--radius-sm); background: transparent; font-size: var(--text-sm); color: var(--color-text-secondary); }
+.mkinds__btn.is-active { background: var(--color-primary); color: #fff; }

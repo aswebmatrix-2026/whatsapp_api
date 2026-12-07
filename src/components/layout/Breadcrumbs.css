@@ -1,0 +1,15 @@
+.breadcrumbs { min-width: 0; }
+
+.breadcrumbs__list { display: flex; align-items: center; flex-wrap: nowrap; gap: var(--space-1); font-size: var(--text-sm); overflow: hidden; }
+
+.breadcrumbs__item { display: flex; align-items: center; gap: var(--space-1); white-space: nowrap; }
+
+.breadcrumbs__link { color: var(--color-text-secondary); }
+.breadcrumbs__link:hover { color: var(--color-primary); }
+.breadcrumbs__separator { color: #94a3b8; flex-shrink: 0; }
+.breadcrumbs__current { color: var(--color-dark); font-weight: var(--weight-semibold); overflow: hidden; text-overflow: ellipsis; }
+
+/* On small screens keep only the current page to save space. */
+@media (max-width: 599px) {
+  .breadcrumbs__item:not(:last-child) { display: none; }
+}

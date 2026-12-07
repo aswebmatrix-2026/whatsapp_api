@@ -1,0 +1,10 @@
+.profile__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); margin: 0 0 var(--space-6); padding-bottom: var(--space-5); border-bottom: 1px solid var(--color-border); }
+.profile__facts dt { font-size: var(--text-xs); color: var(--color-text-secondary); }
+.profile__facts dd { margin: 2px 0 0; font-weight: var(--weight-medium); color: var(--color-dark); overflow-wrap: anywhere; }
+.profile__role { text-transform: capitalize; }
+.profile__form { display: grid; gap: var(--space-4); max-width: 460px; justify-items: start; }
+.profile__form > * { width: 100%; }
+.profile__form > .btn { width: auto; }
+.profile__error { padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-danger-soft); color: #991b1b; font-size: var(--text-sm); }
+.profile__layout { display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+@media (min-width: 1100px) { .profile__layout { grid-template-columns: 1fr 1fr; align-items: start; } }

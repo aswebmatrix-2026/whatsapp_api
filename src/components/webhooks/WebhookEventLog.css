@@ -1,0 +1,9 @@
+.webhook-filters { align-items: flex-end; }
+.webhook-filters > * { min-width: 180px; flex: 1 1 180px; }
+.webhook-code { font-size: var(--text-xs); background: #f1f5f9; padding: 2px 6px; border-radius: var(--radius-sm); overflow-wrap: anywhere; }
+.webhook-error { max-width: 320px; overflow-wrap: anywhere; font-size: var(--text-xs); }
+.webhook-meta { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-2) var(--space-4); margin: 0; font-size: var(--text-sm); }
+.webhook-meta dt { color: var(--color-text-secondary); }
+.webhook-meta dd { margin: 0; }
+.webhook-subhead { font-size: var(--text-sm); font-weight: var(--weight-semibold); margin: var(--space-2) 0 0; }
+.webhook-json { max-height: 320px; overflow: auto; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-3); font-size: var(--text-xs); margin: 0; }

@@ -1,0 +1,9 @@
+.modal__backdrop { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: var(--space-4); background: rgba(17, 24, 39, 0.55); overflow-y: auto; }
+.modal { width: 100%; max-height: calc(100vh - 2rem); display: flex; flex-direction: column; background: var(--color-card); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); outline: none; }
+.modal--sm { max-width: 440px; } .modal--md { max-width: 620px; } .modal--lg { max-width: 860px; }
+.modal__header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-border); }
+.modal__title { font-size: var(--text-lg); }
+.modal__close { display: grid; place-items: center; width: 34px; height: 34px; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--color-text-secondary); }
+.modal__close:hover:not(:disabled) { background: var(--color-bg); }
+.modal__body { padding: var(--space-5); overflow-y: auto; }
+.modal__footer { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: var(--space-3); padding: var(--space-4) var(--space-5); border-top: 1px solid var(--color-border); }

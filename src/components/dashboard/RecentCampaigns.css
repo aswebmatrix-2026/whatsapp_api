@@ -1,0 +1,8 @@
+.recent-campaigns__scroll { position: relative; overflow-x: auto; margin: 0 calc(var(--space-5) * -1); padding: 0 var(--space-5); }
+.recent-campaigns__table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: var(--text-sm); }
+.recent-campaigns__table th, .recent-campaigns__table td { padding: var(--space-3); text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: middle; }
+.recent-campaigns__table thead th { font-size: var(--text-xs); font-weight: var(--weight-semibold); color: var(--color-text-secondary); background: var(--color-bg); }
+.recent-campaigns__table tbody tr:last-child > * { border-bottom: 0; }
+.recent-campaigns__table .is-numeric { text-align: right; font-variant-numeric: tabular-nums; }
+.recent-campaigns__name { font-weight: var(--weight-semibold); color: var(--color-dark); }
+.recent-campaigns__when { color: var(--color-text-secondary); white-space: nowrap; }
