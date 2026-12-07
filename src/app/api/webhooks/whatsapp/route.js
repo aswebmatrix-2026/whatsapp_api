@@ -18,16 +18,24 @@ const same = (a, b) => {
   return x.length === y.length && timingSafeEqual(x, y);
 };
 
+// Set WEBHOOK_DEBUG=true in the environment to make a failed verification say WHY (no secrets are ever shown). Remove it afterwards.
+const DEBUG = process.env.WEBHOOK_DEBUG === "true";
+const deny = (reason) => text(DEBUG ? `Forbidden: ${reason}` : "Forbidden", 403);
+
 export async function GET(request) {
   try {
     const p = request.nextUrl.searchParams;
     const expected = await getVerifyToken();
+    const given = p.get("hub.verify_token") || "";
     const challenge = p.get("hub.challenge") || "";
-    if (p.get("hub.mode") === "subscribe" && expected && same(p.get("hub.verify_token") || "", expected) && /^[\w-]{1,200}$/.test(challenge)) return text(challenge, 200);
-    return text("Forbidden", 403);
+    if (p.get("hub.mode") !== "subscribe") return deny("hub.mode is not 'subscribe'");
+    if (!expected) return deny("no verify token is saved in this app's database (generate one in WhatsApp Settings on THIS deployment)");
+    if (!same(given, expected)) return deny(`token does not match (you sent ${given.length} chars, saved token has ${String(expected).length} chars, saved token ends with '${String(expected).slice(-4)}')`);
+    if (!/^[\w-]{1,200}$/.test(challenge)) return deny("hub.challenge must be letters, numbers, _ or - only");
+    return text(challenge, 200);
   } catch (error) {
     console.error("[webhook] verification failed:", error.code || error.message);
-    return text("Forbidden", 403);
+    return deny(`server error: ${error.code || error.message}`);
   }
 }
 
